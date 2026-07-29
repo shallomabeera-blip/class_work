@@ -1,5 +1,5 @@
 # name of the  Workflow (appears in the actions tab)
-name: hello Shalom workflow
+name: hello Shalom 
 
 on:
   # name of the event that triggers the workflow
