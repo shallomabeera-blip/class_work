@@ -1,0 +1,21 @@
+# name of the  Workflow (appears in the actions tab)
+name: hello Shalom workflow
+
+on:
+  # name of the event that triggers the workflow
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+jobs:
+  # name of the job
+  greet:
+    # name of the runner
+    runs-on: ubuntu-latest
+    steps:
+      # name of the step
+      - name: Print Hello Shalom
+        # the action to run
+        run: echo "Hello Shalom"
+  
+    
